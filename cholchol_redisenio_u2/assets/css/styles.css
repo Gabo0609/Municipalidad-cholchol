@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.banner {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.banner-fondo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5); 
+  color: white;
+  text-align: center;
+}
+
+.logo-muni {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+.titulo-muni {
+  font-size: 2rem;
+}
+
+.navbar {
+  transition: background-color 0.3s ease, padding 0.3s ease;
+}
+
+section {
+  margin-top: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #004080;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+form .form-control.is-invalid {
+  border: 2px solid red;
+}
+
+form .form-control.is-valid {
+  border: 2px solid green;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+#btn-arriba {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  background-color: #004080;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+#btn-arriba:hover {
+  background-color: #0066cc;
+}
